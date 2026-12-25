@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+saved_model/*.pt
+visualization/results/*.png
+visualization/results/*.csv
+visualization/results/*.txt
+logtrain/*.log
+data/*.pkl
+.ipynb_checkpoints/
